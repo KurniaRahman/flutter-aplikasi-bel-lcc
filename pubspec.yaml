@@ -1,0 +1,58 @@
+name: fpn_bel
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  # Pastikan kamu memang menggunakan Dart SDK versi 3.9.2 atau lebih baru
+  # Jika ragu, ganti baris ini menjadi: sdk: '>=3.0.0 <4.0.0'
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  flutter_blue_plus: ^1.3.1
+  cupertino_icons: ^1.0.8
+
+  # TAMBAHKAN BARIS INI (Cek versi terbaru di pub.dev)
+  google_fonts: ^6.2.1
+
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# Bagian ini spesifik untuk Flutter
+flutter:
+  uses-material-design: true
+
+  # Untuk menambah aset (gambar), hapus komentar di bawah ini
+assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true       # Membuat ikon untuk Android
+  ios: true           # Membuat ikon untuk iOS
+  image_path: "assets/images/logo.png" # Path ke logo perseginmu
+  min_sdk_android: 21  # Versi minimum SDK Android
+  shield_android: false # Nonaktifkan ikon berlatar belakang
+  
+
+  # Untuk menambah font kustom, hapus komentar di bawah ini
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
